@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="312" viewBox="0 0 1064 312" role="img" aria-labelledby="title description">
+  <title id="title">Dispatch order after a JSON round trip</title>
+  <desc id="description">Two requests are due together. Zebra entered first. Sorting object keys moves Amber ahead of Zebra. Saving an ordered list preserves the arrival order.</desc>
+  <rect width="1064" height="312" rx="18" fill="#f3f6fa"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#182939">
+    <g transform="translate(16 16)">
+    <rect x="1" y="1" width="506" height="278" rx="11" fill="#fff" stroke="#d7e0e9"/>
+    <text x="24" y="44" text-anchor="start" font-size="26" font-weight="700" fill="#182939">Sorted JSON object</text>
+    <path d="M24 64H484" stroke="#d7e0e9" stroke-width="1.5"/>
+    <text x="24" y="97" text-anchor="start" font-size="16" font-weight="700" fill="#536a7c">QUEUED</text>
+    <text x="484" y="97" text-anchor="end" font-size="16" font-weight="700" fill="#536a7c">RESTORED</text>
+    <path d="M155 131 C226 131 282 188 353 188" stroke="#fff" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M155 131 C226 131 282 188 353 188" stroke="#2657aa" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="155" cy="131" r="5" fill="#2657aa"/>
+    <path d="M344 181 L355 188 L344 195" fill="none" stroke="#2657aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="139" text-anchor="start" font-size="21" font-weight="400" fill="#6c7d8d">1</text>
+    <text x="54" y="139" text-anchor="start" font-size="24" font-weight="700" fill="#2657aa">Zebra</text>
+    <text x="484" y="196" text-anchor="end" font-size="24" font-weight="700" fill="#2657aa">Zebra</text>
+    <path d="M155 188 C226 188 282 131 353 131" stroke="#fff" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M155 188 C226 188 282 131 353 131" stroke="#a64c05" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="155" cy="188" r="5" fill="#a64c05"/>
+    <path d="M344 124 L355 131 L344 138" fill="none" stroke="#a64c05" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="196" text-anchor="start" font-size="21" font-weight="400" fill="#6c7d8d">2</text>
+    <text x="54" y="196" text-anchor="start" font-size="24" font-weight="700" fill="#a64c05">Amber</text>
+    <text x="484" y="139" text-anchor="end" font-size="24" font-weight="700" fill="#a64c05">Amber</text>
+    <rect x="24" y="226" width="460" height="37" rx="6" fill="#fff1e5"/>
+    <text x="254" y="251" text-anchor="middle" font-size="20" font-weight="700" fill="#893803">Amber runs first. Order changed.</text>
+    </g>
+    <g transform="translate(540 16)">
+    <rect x="1" y="1" width="506" height="278" rx="11" fill="#fff" stroke="#d7e0e9"/>
+    <text x="24" y="44" text-anchor="start" font-size="26" font-weight="700" fill="#182939">Ordered list</text>
+    <path d="M24 64H484" stroke="#d7e0e9" stroke-width="1.5"/>
+    <text x="24" y="97" text-anchor="start" font-size="16" font-weight="700" fill="#536a7c">QUEUED</text>
+    <text x="484" y="97" text-anchor="end" font-size="16" font-weight="700" fill="#536a7c">RESTORED</text>
+    <path d="M155 131 C226 131 282 131 353 131" stroke="#fff" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M155 131 C226 131 282 131 353 131" stroke="#2657aa" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="155" cy="131" r="5" fill="#2657aa"/>
+    <path d="M344 124 L355 131 L344 138" fill="none" stroke="#2657aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="139" text-anchor="start" font-size="21" font-weight="400" fill="#6c7d8d">1</text>
+    <text x="54" y="139" text-anchor="start" font-size="24" font-weight="700" fill="#2657aa">Zebra</text>
+    <text x="484" y="139" text-anchor="end" font-size="24" font-weight="700" fill="#2657aa">Zebra</text>
+    <path d="M155 188 C226 188 282 188 353 188" stroke="#fff" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M155 188 C226 188 282 188 353 188" stroke="#a64c05" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="155" cy="188" r="5" fill="#a64c05"/>
+    <path d="M344 181 L355 188 L344 195" fill="none" stroke="#a64c05" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="196" text-anchor="start" font-size="21" font-weight="400" fill="#6c7d8d">2</text>
+    <text x="54" y="196" text-anchor="start" font-size="24" font-weight="700" fill="#a64c05">Amber</text>
+    <text x="484" y="196" text-anchor="end" font-size="24" font-weight="700" fill="#a64c05">Amber</text>
+    <rect x="24" y="226" width="460" height="37" rx="6" fill="#e5f6ef"/>
+    <text x="254" y="251" text-anchor="middle" font-size="20" font-weight="700" fill="#0d6044">Zebra runs first. Order preserved.</text>
+    </g>
+  </g>
+</svg>
