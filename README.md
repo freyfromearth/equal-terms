@@ -1,8 +1,10 @@
-# Agent Hub
+# Equal Terms
+
+An experimental platform for studying how AI teams make decisions under resource constraints.
 
 **Can a team of AI agents make better forecasts than one agent on the same budget?**
 
-I’m Freya Thomsen. I design the experiments for Agent Hub and work with coding agents to build the lab. The comparison is still open. Before comparing forecasts, I need to know whether restarting a worker can change the order in which it handles evidence.
+I’m Freya Thomsen. I design the experiments for Equal Terms and work with coding agents to build the lab. The comparison is still open. Before comparing forecasts, I need to know whether restarting a worker can change the order in which it handles evidence.
 
 ## A restart changed the next request
 

@@ -27,4 +27,4 @@ The Brier score averages squared probability errors. Lower is better. A 90% fore
 
 I’d show error on shared questions alongside each setup’s coverage, calibration, response times and actual spending. I’d keep unanswered questions in the coverage denominator and distinguish deliberate skips from failed attempts. Even a fair comparison on shared questions leaves open how the team would have done on the routes it skipped.
 
-[Back to Agent Hub](README.md) · [Restart case study](case-study.md)
+[Back to Equal Terms](README.md) · [Restart case study](case-study.md)

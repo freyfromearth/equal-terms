@@ -1,6 +1,6 @@
 # Why two requests switched places after a restart
 
-An Agent Hub worker recovered every pending request from a checkpoint and still picked the wrong one next. Two follow-ups were due at the same time. The scheduler used their original queue order to break the tie.
+An Equal Terms worker recovered every pending request from a checkpoint and still picked the wrong one next. Two follow-ups were due at the same time. The scheduler used their original queue order to break the tie.
 
 ## The test that caught it
 
@@ -27,4 +27,4 @@ Python considers the original and restored dictionaries equal in both rows. Test
 
 **Test the next action.** The [regression tests](test_replay.py) check which request runs first, all six arrival orders of a three-way tie and a case where an earlier due time takes priority.
 
-[Back to Agent Hub](README.md) · [Research design](research.md)
+[Back to Equal Terms](README.md) · [Research design](research.md)
