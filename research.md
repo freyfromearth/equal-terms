@@ -6,7 +6,7 @@
 
 I want to know whether mixing models helps agents catch mistakes they might otherwise share. I’d compare a solo forecaster, a team using the same model and a team using different models. The same-model team helps separate the effect of working together from the effect of mixing models.
 
-Each setup gets the same questions, evidence cutoff, access rights, forecast horizon and deadline. The whole team shares the token and tool budget available to the solo agent. I’d compare forecasts at equal actual cost, since identical limits can hide differences in spending.
+Each setup gets the same questions, evidence cutoff, access rights, forecast horizon and deadline. The whole team shares the spending ceiling and the total token, tool and call limits available to the solo agent. Either side can spend less. I’ll report actual spending and coverage across all assignments.
 
 ## How a better score can mislead
 
